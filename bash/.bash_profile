@@ -1,5 +1,7 @@
 # profile
-export PATH="$HOME/.cargo/bin:$HOME/.local/bin:/opt/bin:$PATH"
+export PATH="$HOME/.cargo/bin:$HOME/.local/bin:/opt/bin:/opt/apps/qmk/bin:/usr/sbin/:$PATH"
+export PATH="$HOME/.local/share/gem/ruby/3.3.0/bin:$PATH"
+
 export CDPATH=".:/opt:$CDPATH"
 # set PATH $HOME/.nix-profile/bin /nix/var/nix/profiles/default/bin $HOME/.nix-profile/bin $PATH
 
@@ -8,7 +10,7 @@ export VISUAL='emacsclient -t -c'
 export ALTERNATE_EDITOR='vim'
 export DOCKER_HOST=unix:///var/run/docker.sock
 
-export DEBEMAIL="shanavas.m@proton.me"
+export DEBEMAIL="shanavasm@proton.me"
 export DEBFULLNAME="Shanavas M"
 export DEBOOTSTRAP_DIR="/usr/share/debootstrap"
 

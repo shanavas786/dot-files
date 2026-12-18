@@ -7,13 +7,13 @@
        (corfu +orderless)
        ;; (helm +fuzzy)     ; the *other* search engine for love and life
        ;;ido              ; the other *other* search engine...
-       ;; ivy              ; a search engine for love and life
-       vertico              ; a search engine for love and life
+       ivy              ; a search engine for love and life
+       ;; vertico              ; a search engine for love and life
 
        :ui
        ;;deft              ; notational velocity for Emacs
        doom              ; what makes DOOM look the way it does
-       doom-dashboard    ; a nifty splash screen for Emacs
+       dashboard         ; a nifty splash screen for Emacs
        ;; doom-quit         ; DOOM quit-message prompts when you quit Emacs
        ophints           ; display visual hints when editing in evil
        ;; fill-column       ; a `fill-column' indicator
@@ -107,13 +107,14 @@
        ;;idris             ;
        (java +lsp +tree-sitter) ; the poster child for carpal tunnel syndrome
        (javascript +lsp)          ; all(hope(abandon(ye(who(enter(here))))))
+       kotlin              ;
        ;;julia             ; a better, faster MATLAB
        ;;latex             ; writing papers in Emacs has never been so fun
        ;;ledger            ; an accounting system in Emacs
        ;;lua               ; one-based indices? one-based indices
        markdown          ; writing docs for people to ignore
        ;;nim               ; python + lisp at the speed of c
-       ;;nix               ; I hereby declare "nix geht mehr!"
+       (nix +lsp)          ; I hereby declare "nix geht mehr!"
        ;;ocaml             ; an objective camel
        (org              ; organize your plain life in plain text
         +attach          ; custom attachment system

@@ -34,3 +34,7 @@
 
 [init]
 	defaultBranch = main
+
+
+[includeIf "gitdir:/opt/debian/packaging/"]
+    path = /opt/debian/packaging/gitconfig

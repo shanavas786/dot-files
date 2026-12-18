@@ -27,3 +27,4 @@ stow vim -t ~
 stow clang -t ~
 stow python -t ~
 stow tmux -t ~
+stow quilt -t ~
